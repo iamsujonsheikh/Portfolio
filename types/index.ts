@@ -1,27 +1,16 @@
-export interface IProjects {
-    id: string
-    title: string;
-    img: string;
-    live: string;
-    code: string;
-    /** What you did on this project, e.g. "Full-Stack Developer" */
-    role: string;
-    /** Year the project was built */
-    year: number;
-    /** Only featured projects are shown by default on the Projects page */
-    featured: boolean;
-    technologies: string[];
-    description: string[]
-};
-
-export type SkillCategory = 'all' | 'programming' | 'web' | 'tools';
+export type SkillCategory = 'frontend' | 'backend' | 'data' | 'ai' | 'automation' | 'infra' | 'tools';
 
 export type SkillRating = 1 | 2 | 3 | 4 | 5;
 
 export interface ISkills {
     id: number;
     title: string;
-    img: string;
+    /** Logo in /public/assets/skills. Leave out and set `icon` instead when there is no logo. */
+    img?: string;
+    /** Logo is dark/black: shown inverted on dark backgrounds */
+    darkLogo?: boolean;
+    /** Icon key from lib/icons.ts, used when there is no logo image */
+    icon?: import("@/lib/icons").IconKey;
     category: SkillCategory
     rating: SkillRating;
 };
@@ -36,6 +25,8 @@ export interface IExperience {
     type?: string;
     /** Dates or duration, shown exactly as written */
     period: string;
+    /** Marks the role you hold now (shows a "Current role" badge) */
+    current?: boolean;
     /** What the company does (one line, optional) */
     about?: string;
     /** One or two sentences about your role */

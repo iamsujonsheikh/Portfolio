@@ -1,18 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
 import MotionProvider from "@/components/providers/MotionProvider";
 import { socialLinks } from "@/data/Socials";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Headings, hero typography and primary interface text.
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// Technical labels, metadata, workflow labels and code-like details.
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
 });
 
 export const metadata: Metadata = {
@@ -26,12 +29,15 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name }],
   keywords: [
     "Sujon Sheikh",
-    "Full-Stack JavaScript Developer",
-    "React developer",
-    "Next.js developer",
+    "Forward Deployed Engineer",
+    "FDE",
+    "AI automation engineer",
+    "Business automation",
+    "AI agents",
+    "Full-stack engineer",
+    "Next.js",
     "Node.js",
-    "MongoDB",
-    "MERN stack",
+    "TypeScript",
     "Bangladesh",
   ],
   openGraph: {
@@ -50,7 +56,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#121821",
+  themeColor: "#0a0f1c",
 };
 
 const personJsonLd = {
@@ -68,8 +74,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    <html lang="en">
+      <body
+        className={`${spaceGrotesk.variable} ${plexMono.variable} antialiased`}
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

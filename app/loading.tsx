@@ -1,10 +1,12 @@
 const Loading = () => {
   return (
-    <div className="flex justify-center items-center gap-3 h-screen bg-surface">
-      <p role="status" className="text-slate-400 text-3xl">Loading...</p>
+    <div className="flex h-dvh items-center justify-center">
+      <span className="sr-only" role="status">
+        Loading…
+      </span>
       <span
         aria-hidden="true"
-        className="h-12 w-12 animate-spin rounded-full border-4 border-slate-500 border-t-transparent"
+        className="h-10 w-10 animate-spin rounded-full border-2 border-white/10 border-t-emerald-400"
       />
     </div>
   );

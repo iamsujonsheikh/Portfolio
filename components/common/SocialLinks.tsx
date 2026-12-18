@@ -1,29 +1,24 @@
-import { SocialId, socialLinks } from "@/data/Socials";
-import {
-    IconBrandFacebook,
-    IconBrandGithub,
-    IconBrandLeetcode,
-    IconBrandLinkedin,
-} from "@tabler/icons-react";
+import { socialLinks, type SocialId } from "@/data/Socials";
+import { FacebookIcon, GithubIcon, LinkedinIcon } from "@/components/icons/BrandIcons";
+import { cn } from "@/lib/cn";
 
-
-const icons: Record<SocialId, typeof IconBrandGithub> = {
-    linkedin: IconBrandLinkedin,
-    github: IconBrandGithub,
-    leetcode: IconBrandLeetcode,
-    facebook: IconBrandFacebook,
+/** Brand icon for each profile in data/Socials.ts. */
+export const socialIcons: Record<SocialId, typeof GithubIcon> = {
+    linkedin: LinkedinIcon,
+    github: GithubIcon,
+    facebook: FacebookIcon,
 };
 
 interface SocialLinksProps {
     className?: string;
-    iconClassName?: string;
 }
 
-const SocialLinks = ({ className = "", iconClassName = "" }: SocialLinksProps) => {
+// Round icon buttons for every profile in data/Socials.ts.
+const SocialLinks = ({ className }: SocialLinksProps) => {
     return (
-        <ul className={className}>
+        <ul className={cn("flex items-center gap-2", className)}>
             {socialLinks.map(({ id, name, href }) => {
-                const Icon = icons[id];
+                const Icon = socialIcons[id];
                 return (
                     <li key={id}>
                         <a
@@ -31,12 +26,10 @@ const SocialLinks = ({ className = "", iconClassName = "" }: SocialLinksProps) =
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={name}
-                            className="block rounded focus-visible:outline-2 focus-visible:outline-brand"
+                            title={name}
+                            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/12 bg-white/[0.03] text-slate-400 backdrop-blur-md transition-colors duration-200 hover:border-emerald-400/50 hover:text-emerald-300"
                         >
-                            <Icon
-                                aria-hidden="true"
-                                className={`text-brand hover:scale-125 duration-500 ${iconClassName}`}
-                            />
+                            <Icon className="h-4 w-4" />
                         </a>
                     </li>
                 );

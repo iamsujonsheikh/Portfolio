@@ -1,5 +1,5 @@
 export const contact = {
-    email: "sujonsheikh.dev@gmail.com",
+    email: "sujonsheikh.fde@gmail.com",
     phoneDisplay: "+880 1999-986919",
     whatsappNumber: "8801999986919",
     location: "Magura Sadar, Magura",
@@ -17,11 +17,6 @@ export const socialLinks = [
         id: "github",
         name: "GitHub",
         href: "https://github.com/iamsujonsheikh",
-    },
-    {
-        id: "leetcode",
-        name: "LeetCode",
-        href: "https://leetcode.com/u/iamsujon/",
     },
     {
         id: "facebook",

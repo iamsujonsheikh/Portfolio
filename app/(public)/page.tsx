@@ -1,17 +1,26 @@
-import AboutTextContent from "@/components/about/AboutTextContent";
-import DeveloperImage from "@/components/about/DeveloperImage";
-import WhatIDo from "@/components/about/WhatIDo";
+import Automation from "@/components/home/Automation";
+import Capabilities from "@/components/home/Capabilities";
+import Contact from "@/components/home/Contact";
+import Experience from "@/components/home/Experience";
+import Expertise from "@/components/home/Expertise";
+import FdeExplained from "@/components/home/FdeExplained";
+import Hero from "@/components/home/Hero";
+import Overview from "@/components/home/Overview";
 
-
+// Home page sections in order. All of them sit on the one site background.
 const HomePage = () => {
   return (
     <>
-      <div className="flex flex-col md:flex-row justify-between items-center mb-10 sm:mb-2">
-        <AboutTextContent />
-        <DeveloperImage />
-      </div>
-      <WhatIDo />
+      <Hero />
+      <Overview />
+      <Capabilities />
+      <FdeExplained />
+      <Automation />
+      <Experience />
+      <Expertise />
+      <Contact />
     </>
   );
 };
+
 export default HomePage;

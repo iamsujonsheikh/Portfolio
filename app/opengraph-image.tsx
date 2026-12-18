@@ -18,18 +18,18 @@ export default function OpengraphImage() {
                     flexDirection: "column",
                     justifyContent: "center",
                     padding: "80px",
-                    background: "#121821",
-                    borderLeft: "24px solid #5cc48a",
+                    background: "#0a0f1c",
+                    borderLeft: "16px solid #34d399",
                 }}
             >
                 <div style={{ fontSize: 88, fontWeight: 700, color: "#e2e8f0" }}>
                     {siteConfig.name}
                 </div>
-                <div style={{ fontSize: 48, color: "#5cc48a", marginTop: 16 }}>
-                    {siteConfig.jobTitle}
+                <div style={{ fontSize: 48, color: "#34d399", marginTop: 16 }}>
+                    {`${siteConfig.jobTitle} · Neutralogy`}
                 </div>
                 <div style={{ fontSize: 30, color: "#94a3b8", marginTop: 40 }}>
-                    React · Next.js · Node.js · MongoDB
+                    Full-stack engineering · AI automation · Production deployment
                 </div>
             </div>
         ),

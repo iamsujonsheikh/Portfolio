@@ -10,11 +10,14 @@ const siteUrl = (
     (vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000")
 ).replace(/\/$/, "");
 
+const name = "Sujon Sheikh";
+const jobTitle = "Forward Deployed Engineer";
+
 export const siteConfig = {
-    name: "Sujon Sheikh",
-    title: "Sujon Sheikh | Full-Stack JavaScript Developer",
+    name,
+    title: `${name} | ${jobTitle}`,
     description:
-        "Portfolio of Sujon Sheikh, a Full-Stack JavaScript developer (React, Next.js, Node.js, MongoDB) from Bangladesh.",
+        "Portfolio of Sujon Sheikh, a Forward Deployed Engineer from Bangladesh who works directly with clients to turn real problems into production software: product, APIs, data and deployment.",
     url: siteUrl,
-    jobTitle: "Full-Stack JavaScript Developer",
+    jobTitle,
 };

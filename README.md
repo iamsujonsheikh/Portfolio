@@ -1,16 +1,16 @@
 # Sujon Sheikh | Portfolio
 
-Personal portfolio of **Sujon Sheikh**, a Full-Stack JavaScript developer.
+Personal portfolio of **Sujon Sheikh**, Forward Deployed Engineer at Neutralogy: full-stack product engineering, AI & business automation and production deployment.
 Built with Next.js (App Router), React, TypeScript and Tailwind CSS.
 
 - **Live site:** _add your deployed URL here_
-- **Pages:** About, Work Experience, Skills, Projects (+ detail pages), Blog (coming soon), Contact
+- **Pages:** a one-page home (Hero, Overview, Capabilities, What is FDE, AI & Automation Solutions, Experience, Technical expertise, Contact). `/experience`, `/skills` and `/contact` redirect to their home sections.
 
 <!-- Add a screenshot: ![Portfolio screenshot](./public/screenshot.png) -->
 
 ## Tech stack
 
-Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Motion · Tabler Icons
+Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Motion · Lucide icons
 
 ## Getting started
 
@@ -31,12 +31,14 @@ npm run dev        # http://localhost:3000
 
 All content lives in `data/`. No component changes needed:
 
-- `data/projectsDB.ts`: projects (the `id` is the URL slug: `/projects/<id>`). Each project has a `role`, a `year` and a `featured` flag; only `featured: true` projects are shown by default on the Projects page (aim for 4-5)
-- `data/experienceDB.ts`: work experience shown on the `/experience` page as a vertical stepper (newest first). `about`, `responsibilities`, `highlights` and `technologies` are optional and show up on the card automatically. Freelance work is the separate `freelanceWork` entry in the same file
-- `data/skillsDB.ts`: skills (`rating` is 1 to 5, shown as stars)
-- `data/socials.ts`: email, phone, WhatsApp and every social link (used across the whole site)
+- `data/profile.ts`: hero identity, stats, the Overview text and the five capabilities
+- `data/fde.ts`: the "What is Forward Deployed Engineering?" text and the traditional-vs-FDE contrast
+- `data/automation.ts`: the seven AI & automation domains (shown as a capability map, not as shipped products)
+- `data/experienceDB.ts`: work experience, newest first (`current: true` marks the current role). Freelance work is the separate `freelanceWork` entry
+- `data/skillsDB.ts`: skills in seven engineering categories (`rating` is 1 to 5; skills rated 4–5 are highlighted)
+- `data/Socials.ts`: email, phone, WhatsApp and every social link (used across the whole site)
 
-Put the Google Drive link of your resume PDF in `data/Socials.ts` (`resumeUrl`). The "View Resume" button opens it in a new tab, and stays hidden until the link is set. In Drive: right-click the PDF, Share, General access: "Anyone with the link" (Viewer), Copy link.
+Put the Google Drive link of your resume PDF in `data/Socials.ts` (`resumeUrl`). A "Resume" button then appears in the hero. In Drive: right-click the PDF, Share, General access: "Anyone with the link" (Viewer), Copy link.
 
 ## Environment
 
